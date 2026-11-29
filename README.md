@@ -30,7 +30,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.1.1` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.4.2` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
-| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.7.2` |
+| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.7.3` |
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.2.4` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.5` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
@@ -48,7 +48,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | MCP | What it does | Version |
 | --- | --- | --- |
 | **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.2.0` |
-| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.1.4` |
+| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.1.5` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.5` |
 
 #### Plugins
@@ -71,7 +71,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | Bot | What it does | Version |
 | --- | --- | --- |
 | **O Cueca** | Discord bot for the O Cueca channel community | `v1.0.9` |
-| **News** | Discord bot that posts the top news of the day | `v1.1.0` |
+| **News** | Discord bot that posts the top news of the day | `v1.1.1` |
 <!-- programas:fim -->
 
 <sub>Most of these are private while they're in progress.</sub>

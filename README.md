@@ -28,7 +28,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Portfolio Website** | My editing portfolio site | `v1.0.6` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.1.1` |
-| **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.4.2` |
+| **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.4.3` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.7.3` |
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.2.4` |
@@ -38,7 +38,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.5.4` |
 | **Fonê** | Listens to how a narration actually sounds and flags the words that came out wrong | `v0.9` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
-| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.1.2` |
+| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.1.3` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
 #### MCP servers
@@ -55,7 +55,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | Plugin | What it does | Version |
 | --- | --- | --- |
-| **Mr. Dakyo Wheel (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.2` |
+| **Mr. Dakyo Wheel (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.3` |
 | **Mr. Dakyo Wheel (After Effects)** | GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action | `v0.1` |
 
 #### Chrome extensions

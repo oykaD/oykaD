@@ -24,13 +24,13 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Dakyo Studio** | Automatic video editor for faceless YouTube channels, with multi-language support | `v1.4.4` |
 | **Kick Downloader** | Downloads Kick VODs or just the part you need, no website required | `v1.1.0` |
 | **YouTube Downloader** | Downloads YouTube videos straight into Premiere-ready files | `v1.1.6` |
-| **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.0.5` |
-| **Portfolio Website** | My editing portfolio site | `v1.0.6` |
+| **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.0.6` |
+| **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.1.1` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.4.3` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
-| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.7.3` |
+| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.7.4` |
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.2.4` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.5` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
@@ -71,7 +71,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | Bot | What it does | Version |
 | --- | --- | --- |
 | **O Cueca** | Discord bot for the O Cueca channel community | `v1.0.9` |
-| **News** | Discord bot that posts the top news of the day | `v1.1.1` |
+| **News** | Discord bot that posts the top news of the day | `v1.1.3` |
 <!-- programas:fim -->
 
 <sub>Most of these are private while they're in progress.</sub>

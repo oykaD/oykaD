@@ -9,7 +9,7 @@
   "Voice Cloner": "v1.4.6",
   "Vocal Remover": "v1.0.8",
   "Kontrol": "v1.7.7",
-  "ZDR Agent": "v1.2.6",
+  "ZDR Agent": "v1.2.7",
   "Compressor": "v1.1.5",
   "Deadlock Tracker": "planning",
   "Watcher": "v1.0.6",
@@ -26,6 +26,7 @@
   "After Effects MCP": "v1.2.0",
   "Premiere Pro MCP": "v1.1.8",
   "Photoshop MCP": "v1.1.6",
+  "Blender MCP": "v0.1",
   "O Cueca": "v1.1.0",
   "News": "v1.1.4"
 }

@@ -48,7 +48,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | MCP | What it does | Version |
 | --- | --- | --- |
 | **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.3.2` |
-| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.1.8` |
+| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.1.9` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.6` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
 

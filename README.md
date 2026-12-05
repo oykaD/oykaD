@@ -34,12 +34,12 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.4.6` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.5` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
-| **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.1.5` |
+| **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.1.6` |
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.6.4` |
 | **Fonê** | Listens to how a narration actually sounds and flags the words that came out wrong | `v0.9` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.2.1` |
-| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.0.6` |
+| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.0.7` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
 #### MCP servers

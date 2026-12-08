@@ -27,7 +27,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.1.3` |
 | **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
-| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.1.9` |
+| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.0` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.4.9` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.8.5` |
@@ -66,7 +66,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | --- | --- | --- |
 | **Tab Recorder** | Records browser tabs and splits every song into its own file, built with a friend | `v1.3.2` |
 | **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.2` |
-| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v1.9.3` |
+| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v1.9.4` |
 
 #### Discord bots
 

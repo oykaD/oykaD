@@ -23,7 +23,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | --- | --- | --- |
 | **Dakyo Studio** | Automatic video editor for faceless YouTube channels, with multi-language support | `v1.4.4` |
 | **Kick Downloader** | Downloads Kick VODs or just the part you need, no website required | `v1.1.1` |
-| **YouTube Downloader** | Downloads YouTube videos straight into Premiere-ready files | `v1.1.6` |
+| **YouTube Downloader** | Downloads YouTube videos straight into Premiere-ready files | `v1.1.7` |
 | **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.1.3` |
 | **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
@@ -31,7 +31,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.0` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.8.6` |
-| **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.8.5` |
+| **ZDR Agent** | Personal AI agent that learns from every conversation | `v1.8.6` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.5` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.0` |

@@ -42,7 +42,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.4` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.3` |
-| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.3` |
+| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.4` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
 #### MCP servers
@@ -69,8 +69,8 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | Extension | What it does | Version |
 | --- | --- | --- |
 | **Tab Recorder** | Records browser tabs and splits every song into its own file, built with a friend | `v1.3.2` |
-| **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.2` |
-| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.25` |
+| **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.3` |
+| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.26` |
 | **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | planning |
 
 #### Discord bots

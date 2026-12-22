@@ -40,7 +40,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.0.5` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
-| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.3.7` |
+| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.3.8` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.7.6` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
@@ -52,7 +52,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | --- | --- | --- |
 | **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.3.4` |
 | **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.2.1` |
-| **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.6` |
+| **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.7` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
 
 #### Plugins

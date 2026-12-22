@@ -41,7 +41,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.1` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.4` |
-| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.1` |
+| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.2` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
 #### MCP servers
@@ -51,7 +51,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | MCP | What it does | Version |
 | --- | --- | --- |
 | **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.3.8` |
-| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.2.8` |
+| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.2.9` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.9` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
 | **FModel MCP** | Lets Claude read Unreal Engine game files without opening FModel | `v0.1` |

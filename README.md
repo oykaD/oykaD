@@ -40,7 +40,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.0.5` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
-| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.0` |
+| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.1` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.7.6` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 

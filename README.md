@@ -28,7 +28,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.1` |
-| **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.5` |
+| **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.6` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v1.9.6` |
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.67` |
@@ -42,7 +42,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.5` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.3` |
-| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.5` |
+| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.6` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |
 
 #### MCP servers

@@ -37,10 +37,10 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.3` |
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.6.5` |
 | **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v0.9` |
-| **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.5` |
+| **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.6` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.2` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
-| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.4` |
+| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.5` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.3` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.4` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.5` |

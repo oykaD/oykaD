@@ -24,6 +24,7 @@
   {"nome": "Tab Recorder", "tipo": "extensao", "repo": "y-void/tab-recorder", "pasta": "6 Extensões/Tab Recorder", "descricao": "Records browser tabs and splits every song into its own file, built with a friend"},
   {"nome": "YouTube Auto AD", "tipo": "extensao", "repo": "oykaD/youtube-auto-ad", "pasta": "6 Extensões/YouTube Auto AD", "descricao": "Places mid-roll ad slots in YouTube Studio at the interval I choose"},
   {"nome": "Nano Prompter", "tipo": "extensao", "repo": "oykaD/nano-prompter", "pasta": "6 Extensões/Nano Prompter", "descricao": "Fills Google Flow with ready-made image and video prompts from my channels' repos"},
+  {"nome": "Postador", "tipo": "extensao", "repo": "oykaD/postador", "pasta": "6 Extensões/Postador", "descricao": "Uploads and schedules my channels' videos in YouTube Studio from a shared folder"},
   {"nome": "Mr. Dakyo Wheel (Premiere)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-premiere", "pasta": "5 Plugins/Mr. Dakyo Wheel Plugin - Premiere", "descricao": "GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action"},
   {"nome": "Mr. Dakyo Wheel (After Effects)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-after", "pasta": "5 Plugins/Mr. Dakyo Wheel Plugin - After", "descricao": "GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action"},
   {"nome": "After Effects MCP", "tipo": "mcp", "repo": "oykaD/after-effects-mcp", "pasta": "4 MCP/After Effects MCP", "descricao": "Lets Claude build and check my After Effects scenes"},

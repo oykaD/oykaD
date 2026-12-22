@@ -50,7 +50,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | MCP | What it does | Version |
 | --- | --- | --- |
-| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.3.4` |
+| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.3.5` |
 | **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.2.1` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.1.9` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
@@ -68,7 +68,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | --- | --- | --- |
 | **Tab Recorder** | Records browser tabs and splits every song into its own file, built with a friend | `v1.3.2` |
 | **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.2` |
-| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.22` |
+| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.23` |
 
 #### Discord bots
 

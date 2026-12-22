@@ -38,7 +38,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.6.5` |
 | **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v0.9` |
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.4` |
-| **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.1` |
+| **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.2` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.4` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v1.9.3` |
@@ -70,8 +70,8 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | --- | --- | --- |
 | **Tab Recorder** | Records browser tabs and splits every song into its own file, built with a friend | `v1.3.2` |
 | **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.3` |
-| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.26` |
-| **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | planning |
+| **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.27` |
+| **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | `v0.1` |
 
 #### Discord bots
 

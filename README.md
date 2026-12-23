@@ -30,18 +30,18 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.3` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.8` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.1.0` |
-| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.7` |
-| **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.81` |
+| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.8` |
+| **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.82` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.7` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.5` |
-| **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.7.4` |
-| **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.1` |
+| **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.7.5` |
+| **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.2` |
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.7` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.4` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
-| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.4.8` |
-| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.3` |
+| **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
+| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.4` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v0.9` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.6` |
 
@@ -61,7 +61,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | Plugin | What it does | Version |
 | --- | --- | --- |
-| **Mr. Dakyo Wheel (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.4` |
+| **Mr. Dakyo Wheel (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.5` |
 | **Mr. Dakyo Wheel (After Effects)** | GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action | `v0.1` |
 
 #### Chrome extensions
@@ -78,7 +78,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | Bot | What it does | Version |
 | --- | --- | --- |
 | **O Cueca** | Discord bot for the O Cueca channel community | `v1.1.0` |
-| **News** | Discord bot that posts the top news of the day | `v1.1.4` |
+| **News** | Discord bot that posts the top news of the day | `v1.1.5` |
 <!-- programas:fim -->
 
 <sub>Most of these are private while they're in progress.</sub>

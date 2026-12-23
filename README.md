@@ -27,7 +27,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.1.3` |
 | **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.1` |
-| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.1` |
+| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.2` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.7` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.0.8` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.3` |
@@ -35,7 +35,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.5` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.3` |
-| **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.7.1` |
+| **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.7.2` |
 | **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v0.9` |
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.6` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.3` |

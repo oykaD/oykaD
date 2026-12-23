@@ -30,8 +30,8 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.3` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.8` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.1.0` |
-| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.5` |
-| **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.79` |
+| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.7` |
+| **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.80` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.7` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.5` |
@@ -51,9 +51,9 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | MCP | What it does | Version |
 | --- | --- | --- |
-| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.4.0` |
-| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.3.1` |
-| **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.2.1` |
+| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.4.1` |
+| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.3.2` |
+| **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.2.2` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
 | **FModel MCP** | Lets Claude read Unreal Engine game files without opening FModel | `v0.3` |
 

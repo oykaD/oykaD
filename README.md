@@ -30,7 +30,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.3` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.8` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.1.0` |
-| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.8` |
+| **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.11` |
 | **ZDR Agent** | Personal AI agent that learns from every conversation | `v2.0.82` |
 | **Compressor** | Shrinks images, videos and more to fit a size limit, like a 2 MB YouTube thumbnail | `v1.1.7` |
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
@@ -39,7 +39,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.2` |
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.1.7` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.4` |
-| **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v0.9` |
+| **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.6` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0` |

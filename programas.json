@@ -21,6 +21,7 @@
   {"nome": "Overdrive FPS", "repo": "oykaD/overdrive-fps", "pasta": "4 Programas de apoio/Overdrive FPS", "descricao": "Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only"},
   {"nome": "QG", "repo": "oykaD/qg", "pasta": "4 Programas de apoio/QG", "descricao": "Pixel-art map of all my YouTube channels: videos in each stage and long jobs running"},
   {"nome": "Black Box", "repo": "oykaD/caixa-preta", "pasta": "4 Programas de apoio/Caixa-Preta", "descricao": "Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues"},
+  {"nome": "Gatilho", "repo": "oykaD/gatilho", "pasta": "4 Programas de apoio/Gatilho", "descricao": "Converts mouse sensitivity between 89 games, keeping the same aim"},
   {"nome": "Zipa", "repo": "oykaD/zipa", "pasta": "4 Programas de apoio/Zipa", "descricao": "My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu"},
   {"nome": "Tab Recorder", "tipo": "extensao", "repo": "y-void/tab-recorder", "pasta": "7 Extensões/Tab Recorder", "descricao": "Records browser tabs and splits every song into its own file, built with a friend"},
   {"nome": "YouTube Auto AD", "tipo": "extensao", "repo": "oykaD/youtube-auto-ad", "pasta": "7 Extensões/YouTube Auto AD", "descricao": "Places mid-roll ad slots in YouTube Studio at the interval I choose"},

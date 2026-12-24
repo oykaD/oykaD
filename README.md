@@ -53,7 +53,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | MCP | What it does | Version |
 | --- | --- | --- |
 | **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.4.1` |
-| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.3.3` |
+| **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.3.4` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.2.2` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
 | **FModel MCP** | Lets Claude read Unreal Engine game files without opening FModel | `v0.7` |

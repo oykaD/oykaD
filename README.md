@@ -36,9 +36,9 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Deadlock Tracker** | Follows top Deadlock players and turns their replays into 1080p/4K videos | planning |
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.5` |
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.7.7` |
-| **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.2` |
+| **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.3` |
 | **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.2.1` |
-| **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.4` |
+| **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.5` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.6` |

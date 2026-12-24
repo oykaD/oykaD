@@ -43,7 +43,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.6` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0.1` |
-| **Gatilho** | Converts mouse sensitivity between 89 games, keeping the same aim | `v0.4` |
+| **Gatilho** | Converts mouse sensitivity between 89 games, keeping the same aim | `v0.5` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.6` |
 
 #### MCP servers

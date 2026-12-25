@@ -41,7 +41,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.5` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
-| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.12` |
+| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.13` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0.2` |
 | **Gatilho** | Converts mouse sensitivity between 89 games, keeping the same aim | `v1.0.1` |
 | **Prisma** | Color wheel for my channels: pick a color and copy it as HEX, RGB or HSB | `v0.9` |

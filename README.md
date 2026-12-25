@@ -27,7 +27,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Social Media Downloader** | Downloads videos and audio from Twitter/X, Instagram, TikTok and more, ready for Premiere | `v1.1.5` |
 | **Portfolio Website** | My editing portfolio site | `v1.0.7` |
 | **YouTube Live Downloader** | Grabs clips from YouTube lives while they're still on air, built for clippers | `v1.0.3` |
-| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.3` |
+| **Image Upscaler** | AI image enhancer for game frames and thumbnails, with faithful and creative modes | `v1.2.4` |
 | **Voice Cloner** | Clones voices and narrates scripts on my own GPU, no paid APIs | `v1.5.8` |
 | **Vocal Remover** | Splits vocals and music from any video or audio with AI, running on my own GPU | `v1.1.0` |
 | **Kontrol** | Minimal, Notion-style daily dashboard: habits, calendar, projects and goals | `v2.0.13` |
@@ -41,7 +41,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.5` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
-| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.11` |
+| **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.12` |
 | **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0.2` |
 | **Gatilho** | Converts mouse sensitivity between 89 games, keeping the same aim | `v1.0.1` |
 | **Prisma** | Color wheel for my channels: pick a color and copy it as HEX, RGB or HSB | `v0.9` |

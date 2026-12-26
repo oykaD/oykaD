@@ -28,6 +28,7 @@
   {"nome": "YouTube Auto AD", "tipo": "extensao", "repo": "oykaD/youtube-auto-ad", "pasta": "7 Extensões/YouTube Auto AD", "descricao": "Places mid-roll ad slots in YouTube Studio at the interval I choose"},
   {"nome": "Nano Prompter", "tipo": "extensao", "repo": "oykaD/nano-prompter", "pasta": "7 Extensões/Nano Prompter", "descricao": "Fills Google Flow with ready-made image and video prompts from my channels' repos"},
   {"nome": "Postador", "tipo": "extensao", "repo": "oykaD/postador", "pasta": "7 Extensões/Postador", "descricao": "Uploads and schedules my channels' videos in YouTube Studio from a shared folder"},
+  {"nome": "Turbo", "tipo": "extensao", "repo": "oykaD/turbo", "pasta": "7 Extensões/Turbo", "descricao": "Speeds up the video on any site, up to 4x"},
   {"nome": "Mr. Dakyo Wheel (Premiere)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-premiere", "pasta": "6 Plugins/Mr. Dakyo Wheel Plugin - Premiere", "descricao": "GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action"},
   {"nome": "Mr. Dakyo Wheel (After Effects)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-after", "pasta": "6 Plugins/Mr. Dakyo Wheel Plugin - After", "descricao": "GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action"},
   {"nome": "After Effects MCP", "tipo": "mcp", "repo": "oykaD/after-effects-mcp", "pasta": "5 MCP/After Effects MCP", "descricao": "Lets Claude build and check my After Effects scenes"},

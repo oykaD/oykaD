@@ -29,13 +29,13 @@
   {"nome": "Nano Prompter", "tipo": "extensao", "repo": "oykaD/nano-prompter", "pasta": "7 Extensões/Nano Prompter", "descricao": "Fills Google Flow with ready-made image and video prompts from my channels' repos"},
   {"nome": "Postador", "tipo": "extensao", "repo": "oykaD/postador", "pasta": "7 Extensões/Postador", "descricao": "Uploads and schedules my channels' videos in YouTube Studio from a shared folder"},
   {"nome": "Turbo", "tipo": "extensao", "repo": "oykaD/turbo", "pasta": "7 Extensões/Turbo", "descricao": "Speeds up the video on any site, up to 4x"},
-  {"nome": "Mr. Dakyo Wheel (Premiere)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-premiere", "pasta": "6 Plugins/Mr. Dakyo Wheel Plugin - Premiere", "descricao": "GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action"},
-  {"nome": "Mr. Dakyo Wheel (After Effects)", "tipo": "plugin", "repo": "oykaD/mr-dakyo-wheel-after", "pasta": "6 Plugins/Mr. Dakyo Wheel Plugin - After", "descricao": "GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action"},
+  {"nome": "Arsenal (Premiere)", "tipo": "plugin", "repo": "oykaD/arsenal", "pasta": "6 Plugins/Arsenal", "descricao": "GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action"},
+  {"nome": "Vórtice (After Effects)", "tipo": "plugin", "repo": "oykaD/vortice", "pasta": "6 Plugins/Vórtice", "descricao": "GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action"},
   {"nome": "After Effects MCP", "tipo": "mcp", "repo": "oykaD/after-effects-mcp", "pasta": "5 MCP/After Effects MCP", "descricao": "Lets Claude build and check my After Effects scenes"},
   {"nome": "Premiere Pro MCP", "tipo": "mcp", "repo": "oykaD/premiere-pro-mcp", "pasta": "5 MCP/Premiere Pro MCP", "descricao": "Lets Claude cut, arrange and export my Premiere Pro timelines"},
   {"nome": "Photoshop MCP", "tipo": "mcp", "repo": "oykaD/photoshop-mcp", "pasta": "5 MCP/Photoshop MCP", "descricao": "Lets Claude design and retouch my thumbnails in Photoshop"},
   {"nome": "Blender MCP", "tipo": "mcp", "repo": "oykaD/blender-mcp", "pasta": "5 MCP/Blender MCP", "descricao": "Lets Claude build and check my Blender scenes"},
   {"nome": "FModel MCP", "tipo": "mcp", "repo": "oykaD/fmodel-mcp", "pasta": "5 MCP/FModel MCP", "descricao": "Lets Claude read Unreal Engine game files without opening FModel"},
-  {"nome": "O Cueca", "tipo": "bot", "repo": "oykaD/discord-bots", "pasta": "8 Bots/Discord Bots", "prefixo": "o-cueca-", "descricao": "Discord bot for the O Cueca channel community"},
-  {"nome": "News", "tipo": "bot", "repo": "oykaD/discord-bots", "pasta": "8 Bots/Discord Bots/news", "prefixo": "news-", "descricao": "Discord bot that posts the top news of the day"}
+  {"nome": "O Cueca", "tipo": "bot", "repo": "oykaD/discord-bots", "pasta": "9 Bots/Discord Bots", "prefixo": "o-cueca-", "descricao": "Discord bot for the O Cueca channel community"},
+  {"nome": "News", "tipo": "bot", "repo": "oykaD/discord-bots", "pasta": "9 Bots/Discord Bots/news", "prefixo": "news-", "descricao": "Discord bot that posts the top news of the day"}
 ]

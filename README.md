@@ -53,7 +53,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | MCP | What it does | Version |
 | --- | --- | --- |
-| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.4.1` |
+| **After Effects MCP** | Lets Claude build and check my After Effects scenes | `v1.4.2` |
 | **Premiere Pro MCP** | Lets Claude cut, arrange and export my Premiere Pro timelines | `v1.3.5` |
 | **Photoshop MCP** | Lets Claude design and retouch my thumbnails in Photoshop | `v1.2.2` |
 | **Blender MCP** | Lets Claude build and check my Blender scenes | `v0.9` |
@@ -63,8 +63,8 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 
 | Plugin | What it does | Version |
 | --- | --- | --- |
-| **Mr. Dakyo Wheel (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.5` |
-| **Mr. Dakyo Wheel (After Effects)** | GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action | `v0.1` |
+| **Arsenal (Premiere)** | GTA-style tool wheel for Premiere Pro: hold Ctrl + right-click and pick an action | `v1.1.6` |
+| **Vórtice (After Effects)** | GTA-style tool wheel for After Effects: hold Ctrl + right-click and pick an action | `v0.1` |
 
 #### Chrome extensions
 

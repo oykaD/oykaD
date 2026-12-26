@@ -74,7 +74,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **YouTube Auto AD** | Places mid-roll ad slots in YouTube Studio at the interval I choose | `v1.1.3` |
 | **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.32` |
 | **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | `v1.2.7` |
-| **Turbo** | Speeds up the video on any site, up to 4x | `v0.4` |
+| **Turbo** | Speeds up the video on any site, up to 4x | `v0.5` |
 
 #### Discord bots
 

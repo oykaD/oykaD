@@ -42,7 +42,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
 | **QG** | Pixel-art map of all my YouTube channels: videos in each stage and long jobs running | `v2.0.18` |
-| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0.3` |
+| **Black Box** | Flight recorder for my own apps: logs errors and crashes so recurring bugs turn into issues | `v1.0.4` |
 | **Gatilho** | Converts mouse sensitivity between 89 games, keeping the same aim | `v1.0.1` |
 | **Prisma** | Color wheel for my channels: pick a color and copy it as HEX, RGB or HSB | `v0.9` |
 | **Zipa** | My own WinRAR: opens ZIP, RAR, 7z and more, right from the right-click menu | `v1.0.6` |
@@ -75,7 +75,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.32` |
 | **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | `v1.3.6` |
 | **Turbo** | Speeds up the video on any site, up to 4x | `v1.0.6` |
-| **Lurk** | Keeps several live streams open in tiny muted windows, video and chat only | `v1.0` |
+| **Lurk** | Keeps several live streams open in tiny muted windows, video and chat only | `v1.0.1` |
 
 #### Discord bots
 

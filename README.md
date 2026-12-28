@@ -37,7 +37,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Watcher** | Watches long streams for me: transcribes them and finds the moments worth a video | `v1.2.5` |
 | **Toon Factory** | Simple 2D and 3D character creator that exports rigged models, built with a friend | `v1.8.0` |
 | **Escuta** | Listens to how a narration actually sounds and flags the words that came out wrong | `v1.0.3` |
-| **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.2.1` |
+| **VAR** | Review page for video previews: comments pinned to the exact second, right in the browser | `v1.2.2` |
 | **Malha Fina** | Review page to judge AI-generated images and catch the weird ones before they reach a video | `v1.0.6` |
 | **OP.GG Tracker** | League of Legends champion stats, runes and builds at a glance, without opening the website | `v1.0` |
 | **Overdrive FPS** | Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only | `v1.5.0` |
@@ -75,6 +75,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Nano Prompter** | Fills Google Flow with ready-made image and video prompts from my channels' repos | `v2.0.32` |
 | **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | `v1.3.6` |
 | **Turbo** | Speeds up the video on any site, up to 4x | `v1.0.4` |
+| **Lurk** | Keeps several live streams open in tiny muted windows, video and chat only | `v0.1` |
 
 #### Discord bots
 

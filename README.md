@@ -77,6 +77,7 @@ Now I'm also building my own **MCP servers** for **Premiere Pro, After Effects a
 | **Postador** | Uploads and schedules my channels' videos in YouTube Studio from a shared folder | `v1.3.8` |
 | **Turbo** | Speeds up the video on any site, up to 4x | `v1.0.6` |
 | **Lurk** | Keeps several live streams open in tiny muted windows, video and chat only | `v1.0.7` |
+| **Oráculo** | Tracks YouTube video performance over time, right on my own PC | `v0.1` |
 
 #### Discord bots
 

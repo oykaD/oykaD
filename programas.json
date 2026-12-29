@@ -17,6 +17,7 @@
   {"nome": "Escuta", "repo": "oykaD/escuta", "pasta": "4 Programas de apoio/Escuta", "descricao": "Listens to how a narration actually sounds and flags the words that came out wrong"},
   {"nome": "VAR", "repo": "oykaD/var", "pasta": "4 Programas de apoio/VAR", "descricao": "Review page for video previews: comments pinned to the exact second, right in the browser"},
   {"nome": "Malha Fina", "repo": "oykaD/malha-fina", "pasta": "4 Programas de apoio/Malha Fina", "descricao": "Review page to judge AI-generated images and catch the weird ones before they reach a video"},
+  {"nome": "Roteirizador", "repo": "oykaD/roteirizador", "pasta": "4 Programas de apoio/Roteirizador", "descricao": "One page to answer the questions about a video and review its script line by line"},
   {"nome": "OP.GG Tracker", "repo": "oykaD/op.gg-tracker", "pasta": "4 Programas de apoio/OPGG Tracker", "descricao": "League of Legends champion stats, runes and builds at a glance, without opening the website"},
   {"nome": "Overdrive FPS", "repo": "oykaD/overdrive-fps", "pasta": "4 Programas de apoio/Overdrive FPS", "descricao": "Sends each game to the right CPU cores for more FPS, with safe and reversible tweaks only"},
   {"nome": "QG", "repo": "oykaD/qg", "pasta": "4 Programas de apoio/QG", "descricao": "Pixel-art map of all my YouTube channels: videos in each stage and long jobs running"},
